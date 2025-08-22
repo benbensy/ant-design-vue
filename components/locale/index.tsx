@@ -50,6 +50,9 @@ export interface Locale {
     refresh?: string;
     scanned?: string;
   };
+  ColorPicker?: {
+    presetEmpty: string;
+  };
 }
 
 export interface LocaleProviderProps {

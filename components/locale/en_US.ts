@@ -141,6 +141,9 @@ const localeValues: Locale = {
     refresh: 'Refresh',
     scanned: 'Scanned',
   },
+  ColorPicker: {
+    presetEmpty: 'Empty',
+  },
 };
 
 export default localeValues;

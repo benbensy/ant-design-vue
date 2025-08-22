@@ -268,6 +268,10 @@ declare module 'vue' {
     AWatermark: typeof import('ant-design-vue')['Watermark'];
 
     AFlex: typeof import('ant-design-vue')['Flex'];
+
+    AColorPicker: typeof import('ant-design-vue')['ColorPicker'];
+
+    AStyleProvider: typeof import('ant-design-vue')['StyleProvider'];
   }
 }
 export {};

@@ -140,6 +140,9 @@ const localeValues: Locale = {
     refresh: '点击刷新',
     scanned: '已扫描',
   },
+  ColorPicker: {
+    presetEmpty: '暂无',
+  },
 };
 
 export default localeValues;
